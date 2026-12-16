@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/0/d95f64ee3ace4d7eba19e9b40e4d9fe2/artifacts
+end_time: 1797435037412
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: d95f64ee3ace4d7eba19e9b40e4d9fe2
+run_name: capricious-robin-777
+run_uuid: d95f64ee3ace4d7eba19e9b40e4d9fe2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797435030927
+status: 3
+tags: []
+user_id: runner
