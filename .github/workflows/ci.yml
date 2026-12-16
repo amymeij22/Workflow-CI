@@ -70,7 +70,7 @@ jobs:
       - name: Build Docker Model
         run: |
           test -n "${{ secrets.DOCKERHUB_USERNAME }}"
-          mlflow models build-docker -m "mlruns/0/${{ env.RUN_ID }}/artifacts/model" -n "${{ secrets.DOCKERHUB_USERNAME }}/online-shoppers-model:latest"
+          mlflow models build-docker --env-manager=local -m "mlruns/0/${{ env.RUN_ID }}/artifacts/model" -n "${{ secrets.DOCKERHUB_USERNAME }}/online-shoppers-model:latest"
 
       - name: Log in to Docker Hub
         uses: docker/login-action@v3

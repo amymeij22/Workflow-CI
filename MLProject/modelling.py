@@ -66,6 +66,7 @@ def main() -> None:
             sk_model=model,
             artifact_path="model",
             input_example=X_train.iloc[:5],
+            extra_pip_requirements=["SQLAlchemy==2.0.36", "alembic==1.14.0"],
         )
 
         run_id_file = project_dir.parent / "run_id.txt"
