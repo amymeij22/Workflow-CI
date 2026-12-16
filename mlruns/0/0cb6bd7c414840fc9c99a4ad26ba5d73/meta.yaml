@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/0/0cb6bd7c414840fc9c99a4ad26ba5d73/artifacts
+end_time: 1797437705585
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 0cb6bd7c414840fc9c99a4ad26ba5d73
+run_name: melodic-cow-524
+run_uuid: 0cb6bd7c414840fc9c99a4ad26ba5d73
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797437699207
+status: 3
+tags: []
+user_id: runner
