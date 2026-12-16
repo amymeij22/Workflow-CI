@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/0/c944e732b2064c00a2534c7829d2fc36/artifacts
+end_time: 1797436013092
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: c944e732b2064c00a2534c7829d2fc36
+run_name: honorable-gnat-330
+run_uuid: c944e732b2064c00a2534c7829d2fc36
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797436005387
+status: 3
+tags: []
+user_id: runner

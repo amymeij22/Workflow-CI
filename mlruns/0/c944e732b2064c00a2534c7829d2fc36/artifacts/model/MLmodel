@@ -1,0 +1,47 @@
+artifact_path: model
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.12.16
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.5.2
+mlflow_version: 2.19.0
+model_size_bytes: 8071579
+model_uuid: dae82e0765ae4d259b7c8ff9fb41332e
+run_id: c944e732b2064c00a2534c7829d2fc36
+saved_input_example_info:
+  artifact_path: input_example.json
+  pandas_orient: split
+  serving_input_path: serving_input_example.json
+  type: dataframe
+signature:
+  inputs: '[{"type": "double", "name": "Administrative", "required": true}, {"type":
+    "double", "name": "Administrative_Duration", "required": true}, {"type": "double",
+    "name": "Informational", "required": true}, {"type": "double", "name": "Informational_Duration",
+    "required": true}, {"type": "double", "name": "ProductRelated", "required": true},
+    {"type": "double", "name": "ProductRelated_Duration", "required": true}, {"type":
+    "double", "name": "BounceRates", "required": true}, {"type": "double", "name":
+    "ExitRates", "required": true}, {"type": "double", "name": "PageValues", "required":
+    true}, {"type": "double", "name": "SpecialDay", "required": true}, {"type": "double",
+    "name": "OperatingSystems", "required": true}, {"type": "double", "name": "Browser",
+    "required": true}, {"type": "double", "name": "Region", "required": true}, {"type":
+    "double", "name": "TrafficType", "required": true}, {"type": "long", "name": "Weekend",
+    "required": true}, {"type": "long", "name": "Month_Dec", "required": true}, {"type":
+    "long", "name": "Month_Feb", "required": true}, {"type": "long", "name": "Month_Jul",
+    "required": true}, {"type": "long", "name": "Month_June", "required": true}, {"type":
+    "long", "name": "Month_Mar", "required": true}, {"type": "long", "name": "Month_May",
+    "required": true}, {"type": "long", "name": "Month_Nov", "required": true}, {"type":
+    "long", "name": "Month_Oct", "required": true}, {"type": "long", "name": "Month_Sep",
+    "required": true}, {"type": "long", "name": "VisitorType_Other", "required": true},
+    {"type": "long", "name": "VisitorType_Returning_Visitor", "required": true}]'
+  outputs: '[{"type": "long", "required": true}]'
+  params: null
+utc_time_created: '2026-12-16 15:46:48.835545'
