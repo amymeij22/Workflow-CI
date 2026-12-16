@@ -1,0 +1,15 @@
+name: online-shoppers-ci
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12.7
+  - pip
+  - pip:
+      - mlflow==2.19.0
+      - SQLAlchemy==2.0.36
+      - alembic==1.14.0
+      - scikit-learn==1.5.2
+      - pandas==2.2.3
+      - numpy==2.1.3
+      - scipy==1.14.1
+      - cloudpickle==3.1.0
